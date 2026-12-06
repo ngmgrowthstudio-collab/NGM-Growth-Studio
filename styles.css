@@ -180,6 +180,11 @@ details[open] summary .icon { transform: rotate(45deg); }
 .about-art p { position: absolute; bottom: 15px; font-size: .62rem; font-weight: 700; letter-spacing: .13em; }
 .about-copy > p:not(.eyebrow) { margin-top: 14px; max-width: 55ch; }
 .about .text-link { margin-top: 9px; }
+.about-portrait { padding: 0; background: #f4d7c4; overflow: hidden; align-self: stretch; }
+.about-portrait::before { display: none; }
+.about-portrait img { width: 100%; height: 100%; min-height: 360px; object-fit: cover; object-position: center 22%; border-radius: inherit; }
+.about-portrait figcaption { position: absolute; left: 18px; right: 18px; bottom: 15px; z-index: 2; width: fit-content; max-width: calc(100% - 36px); padding: 7px 11px; border-radius: 999px; background: var(--paper); color: var(--plum); font-size: .62rem; font-weight: 700; letter-spacing: .13em; }
+.about-portrait::after { content: ''; display: block; position: absolute; inset: auto 0 0; width: 100%; height: 38%; background: linear-gradient(transparent, #220b2f70); pointer-events: none; border: 0; border-radius: 0; z-index: 1; }
 .contact { background: var(--plum); color: var(--paper); }
 .contact .eyebrow .icon { color: var(--orange); }
 .contact p:not(.eyebrow) { max-width: 46ch; margin: 17px auto 22px; }
@@ -259,6 +264,7 @@ details[open] summary .icon { transform: rotate(45deg); }
   .shift-grid, .why-grid, .about { grid-template-columns: 1fr; }
   .shift-arrow { display: none; }
   .about-art { min-height: 220px; }
+  .about-portrait img { min-height: 280px; }
   .footer { padding-bottom: 76px; }
   .footer .wrap { flex-wrap: wrap; gap: 7px 13px; }
   .footer p { order: 3; width: 100%; }
