@@ -2,6 +2,35 @@ const menuToggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#main-nav');
 const mobileLayout = window.matchMedia('(max-width: 780px)');
 
+// Clean up repeated hero image overlays and improve visible homepage copy.
+document.title = 'Marketing Strategy for Hospitality & Wellness Brands | NGM Growth Studio';
+const metaDescription = document.querySelector('meta[name="description"]');
+if (metaDescription) {
+  metaDescription.setAttribute('content', 'NGM Growth Studio is a Cape Town marketing strategy studio for hospitality, wellness, beauty, fitness, lifestyle, and founder-led brands. Build clearer messaging, content systems, and campaigns that help people take action.');
+}
+const ogTitle = document.querySelector('meta[property="og:title"]');
+if (ogTitle) {
+  ogTitle.setAttribute('content', 'Marketing Strategy for Hospitality & Wellness Brands | NGM Growth Studio');
+}
+const ogDescription = document.querySelector('meta[property="og:description"]');
+if (ogDescription) {
+  ogDescription.setAttribute('content', 'A Cape Town marketing strategy studio helping hospitality, wellness, lifestyle, and founder-led brands clarify their message, content, and campaigns.');
+}
+const heroEyebrow = document.querySelector('.hero .eyebrow');
+if (heroEyebrow) {
+  heroEyebrow.innerHTML = '<span class="orange-dot"></span> CAPE TOWN · MARKETING STRATEGY STUDIO';
+}
+const heroTitle = document.querySelector('#hero-title');
+if (heroTitle) {
+  heroTitle.innerHTML = 'Marketing strategy for <em>hospitality, wellness, and lifestyle brands.</em>';
+}
+const heroIntro = document.querySelector('.hero-intro');
+if (heroIntro) {
+  heroIntro.textContent = 'Clearer messaging, content systems, and campaign direction for brands built around memorable customer experiences.';
+}
+document.querySelector('.hero-outcomes')?.remove();
+document.querySelector('.hero-figure figcaption')?.remove();
+
 // Basic accessibility safeguards
 document.documentElement.setAttribute('lang', document.documentElement.getAttribute('lang') || 'en');
 
