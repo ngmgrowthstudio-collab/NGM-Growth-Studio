@@ -157,7 +157,7 @@ if (footerLocation) footerLocation.textContent = 'Independent marketing studio Â
 if (footerWrap && !document.querySelector('.footer-contact')) {
   const footerContact = document.createElement('div');
   footerContact.className = 'footer-contact';
-  footerContact.innerHTML = `<a class="text-link" href="#faq">FAQ</a><a class="text-link" href="mailto:ngmgrowthstudio@gmail.com">ngmgrowthstudio@gmail.com</a><a class="text-link" href="tel:+27620787557">+27 (0)62 078 7557</a>`;
+  footerContact.innerHTML = `<a class="text-link" href="#faq">FAQ</a>`;
   footerWrap.appendChild(footerContact);
 }
 
